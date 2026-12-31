@@ -90,3 +90,4 @@ openai-api-python-project/
 
 ## Security
 If a key is accidentally pushed to GitHub, revoke it immediately and create a new one. Removing it in a later commit does not make the exposed key safe.
+https://roadmap.sh/projects/openai-api-python
